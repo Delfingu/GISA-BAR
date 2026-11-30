@@ -68,6 +68,11 @@ document.addEventListener('DOMContentLoaded', function () {
       slides[atual].classList.remove('ativo');
       pontos[atual].classList.remove('ativo');
       atual = (indice + slides.length) % slides.length; // volta ao início/fim
+      slides.forEach(function (slide, i) {
+        const ativo = i === atual;
+        slide.inert = !ativo;
+        slide.setAttribute('aria-hidden', !ativo);
+      });
       slides[atual].classList.add('ativo');
       pontos[atual].classList.add('ativo');
     }

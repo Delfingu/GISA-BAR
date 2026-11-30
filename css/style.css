@@ -120,12 +120,13 @@ a:hover{text-decoration-thickness:2px}
   justify-content:center;
   padding:1rem;
   opacity:0;
+  pointer-events:none;
   transition:opacity .55s;
 }
-.slide.ativo{opacity:1}
-.s1{background:url(../imagens/banners/banner1.jpg) center/cover,#8a1d2c}
-.s2{background:url(../imagens/banners/banner2.jpg) center/cover,#c4321f}
-.s3{background:url(../imagens/banners/banner3.jpg) center/cover,#5b0f1f}
+.slide.ativo{opacity:1;pointer-events:auto}
+.s1{background:url(../imagens/fotografias/gisa-bar.jpg) center/cover,#8a1d2c}
+.s2{background:url(../imagens/fotografias/gisa-bar2.png) center/cover,#c4321f}
+.s3{background:url(../imagens/fotografias/gisa-bar3.jpg) center/cover,#5b0f1f}
 .placa{
   width:min(100%,520px);
   border:2px solid var(--neon);
@@ -183,32 +184,6 @@ a:hover{text-decoration-thickness:2px}
 .bloco{width:100%;max-width:1000px;margin:0 auto;padding:2.5rem 5%}
 .lista-destaques{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.5rem;list-style:none}
 .lista-destaques li{border-left:4px solid var(--neon);padding-left:1rem}
-.fotos{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem;margin-top:1rem}
-.mosaico{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.6rem;margin:1rem 0 1.4rem}
-figure{
-  position:relative;
-  min-width:0;
-  min-height:200px;
-  overflow:hidden;
-  border:2px solid #b8923a;
-  border-radius:6px;
-  background:var(--painel);
-}
-figure img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.mosaico figure{min-height:0;aspect-ratio:1}
-figcaption::before{
-  position:absolute;
-  inset:0;
-  display:flex;
-  align-items:center;
-  justify-content:center;
-  padding:1rem;
-  color:var(--ambar);
-  content:attr(data-legenda);
-  font-family:var(--display);
-  text-align:center;
-}
-figure:has(img) figcaption::before{display:none}
 .chamada{padding:2.5rem 5%;border-block:2px solid var(--ambar);background:#c4321f;text-align:center}
 .chamada h2{margin-top:0;color:var(--creme)}
 .pendente,.aviso{
@@ -220,7 +195,7 @@ figure:has(img) figcaption::before{display:none}
 }
 .aviso{max-width:none;margin-bottom:1.2rem;font-style:normal}
 
-.categorias{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:.8rem;margin:1rem 0 1.4rem}
+.categorias{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:.8rem;margin:1rem 0 1.4rem}
 .categoria{
   display:flex;
   align-items:center;
@@ -256,6 +231,8 @@ figure:has(img) figcaption::before{display:none}
 .itens{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 2rem;list-style:none}
 .item{min-width:0;border-bottom:1px dotted #b8923a;padding:1rem 0}
 .item.oculto{display:none}
+.secao{display:block;margin-bottom:.35rem;color:var(--ambar);font-size:.8rem;font-weight:700}
+.secao:empty{display:none}
 .preco{color:var(--brasa);font-family:var(--display);font-size:.95rem}
 
 .contato-grade{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2rem}
@@ -299,17 +276,6 @@ form .botao{margin-top:.8rem}
 #retorno{margin-top:.8rem;color:#b8e4bd;font-weight:bold}
 .mapa{display:flex;min-height:260px;align-items:center;justify-content:center;text-align:center}
 
-.insta-faixa{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:.6rem}
-.insta{
-  display:flex;
-  aspect-ratio:1;
-  align-items:center;
-  justify-content:center;
-  border:1px dashed #b8923a;
-  background:var(--painel);
-  color:var(--ambar);
-  text-decoration:none;
-}
 .agenda{list-style:none}
 .agenda li{display:flex;gap:1.2rem;border-bottom:1px dotted #b8923a;padding:1rem 0}
 
@@ -331,7 +297,7 @@ form .botao{margin-top:.8rem}
 }
 
 @media (min-width:768px) and (max-width:1024px){
-  .categorias,.insta-faixa,.mosaico{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .categorias{grid-template-columns:repeat(3,minmax(0,1fr))}
   .carrossel{height:clamp(380px,58vh,540px)}
   .bloco{padding-inline:4%}
   .topo{gap:1rem}
@@ -406,7 +372,7 @@ form .botao{margin-top:.8rem}
   .prox{right:1rem}
   .pausa{top:1rem;right:1rem;bottom:auto;width:auto;height:44px}
   .bloco{padding:1.75rem 1rem}
-  .categorias,.insta-faixa,.mosaico{grid-template-columns:repeat(2,minmax(0,1fr));gap:.6rem}
+  .categorias{grid-template-columns:repeat(2,minmax(0,1fr));gap:.6rem}
   .categoria{min-height:72px;padding:.8rem .5rem;overflow-wrap:anywhere}
   .itens{grid-template-columns:minmax(0,1fr)}
   .contato-grade{grid-template-columns:minmax(0,1fr);gap:1.25rem}

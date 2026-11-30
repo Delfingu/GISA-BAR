@@ -3,12 +3,12 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Cardápio do GISA BAR: cervejas, drinks, bebidas sem álcool, petiscos e porções.">
-<meta name="keywords" content="GISA BAR, bar, boteco, petiscos, cerveja gelada, cardápio">
+<meta name="description" content="Cardápio do GISA BAR: comidas, drinks, doses, cervejas, bebidas sem álcool e adicionais.">
+<meta name="keywords" content="GISA BAR, cardápio, comidas, drinks, doses, cervejas, bebidas sem álcool, adicionais">
 <meta name="author" content="Projeto acadêmico - Desenvolvimento de Aplicações I">
 <meta name="theme-color" content="#3a0a14">
 <meta property="og:title" content="Cardápio | GISA BAR">
-<meta property="og:description" content="Cardápio do GISA BAR: cervejas, drinks, bebidas sem álcool, petiscos e porções.">
+<meta property="og:description" content="Cardápio do GISA BAR: comidas, drinks, doses, cervejas, bebidas sem álcool e adicionais.">
 <meta property="og:type" content="website">
 <title>Cardápio | GISA BAR</title>
 <link rel="icon" type="image/svg+xml" href="imagens/favicon.svg">
@@ -20,33 +20,111 @@
   <a class="logo" href="index.html"><img src="imagens/logo.svg" alt="GISA BAR - página inicial" width="160" height="44"></a>
   <button class="menu-btn" aria-expanded="false" aria-controls="menu">Menu</button>
   <nav id="menu" class="menu" aria-label="Navegação principal">
-    <a href="index.html">Início</a><a href="cardapio.html">Cardápio</a><a href="sobre.html">Sobre</a><a class="dir" href="fotos.html">Fotos</a><a class="dir" href="agenda.html">Agenda</a><a class="dir" href="contato.html">Contato</a>
+    <a href="index.html">Início</a><a href="cardapio.html">Cardápio</a><a href="sobre.html">Sobre</a><a class="dir" href="agenda.html">Agenda</a><a class="dir" href="contato.html">Contato</a>
   </nav>
 </header>
 <div class="azulejo" aria-hidden="true"></div>
 <main id="conteudo">
 <section class="bloco">
   <h1>Cardápio</h1>
-  <p class="aviso"><strong>Conteúdo demonstrativo.</strong> Os itens e valores abaixo são exemplos. O cardápio e os preços oficiais serão inseridos após confirmação do GISA BAR.</p>
+  <p class="aviso">Itens e valores conforme o cardápio informado. Valores sujeitos a alteração.</p>
   <div class="filtros" role="group" aria-label="Filtrar por categoria">
     <button class="filtro ativo" data-filtro="todos">Todos</button>
-    <button class="filtro" data-filtro="cervejas">Cervejas</button>
+    <button class="filtro" data-filtro="comidas">Comidas</button>
     <button class="filtro" data-filtro="drinks">Drinks</button>
+    <button class="filtro" data-filtro="doses">Doses</button>
+    <button class="filtro" data-filtro="cervejas">Cervejas</button>
     <button class="filtro" data-filtro="sem-alcool">Sem álcool</button>
-    <button class="filtro" data-filtro="petiscos">Petiscos</button>
-    <button class="filtro" data-filtro="porcoes">Porções</button>
+    <button class="filtro" data-filtro="adicionais">Adicionais</button>
   </div>
   <ul class="itens">
-    <li class="item" data-cat="cervejas"><h3>Cerveja long neck</h3><p>Gelada. Marcas a confirmar.</p><span class="preco">Preço a confirmar</span></li>
-    <li class="item" data-cat="cervejas"><h3>Chope</h3><p>Tirado na hora. Disponibilidade a confirmar.</p><span class="preco">Preço a confirmar</span></li>
-    <li class="item" data-cat="drinks"><h3>Caipirinha</h3><p>Drink clássico de boteco. Sabores a confirmar.</p><span class="preco">Preço a confirmar</span></li>
-    <li class="item" data-cat="drinks"><h3>Drink da casa</h3><p>Receita a ser informada pelo bar.</p><span class="preco">Preço a confirmar</span></li>
-    <li class="item" data-cat="sem-alcool"><h3>Refrigerante</h3><p>Opções a confirmar.</p><span class="preco">Preço a confirmar</span></li>
-    <li class="item" data-cat="sem-alcool"><h3>Suco natural</h3><p>Sabores a confirmar.</p><span class="preco">Preço a confirmar</span></li>
-    <li class="item" data-cat="petiscos"><h3>Petisco da casa</h3><p>Descrição a ser informada pelo bar.</p><span class="preco">Preço a confirmar</span></li>
-    <li class="item" data-cat="petiscos"><h3>Pastel</h3><p>Recheios a confirmar.</p><span class="preco">Preço a confirmar</span></li>
-    <li class="item" data-cat="porcoes"><h3>Porção para dividir</h3><p>Itens e tamanhos a confirmar.</p><span class="preco">Preço a confirmar</span></li>
-    <li class="item" data-cat="porcoes"><h3>Batata frita</h3><p>Porção. Acompanhamentos a confirmar.</p><span class="preco">Preço a confirmar</span></li>
+    <li class="item" data-cat="comidas"><span class="secao">Aperitivos</span><h3>Batata Crinkle com Fonduta de queijo</h3><span class="preco">R$ 28,00</span><p>Fonduta de queijo e crisp de alho poró</p></li>
+    <li class="item" data-cat="comidas"><span class="secao">Aperitivos</span><h3>Pastel de Calabresa</h3><span class="preco">R$ 26,00</span><p>6 unidades de pastel, com fonduta de queijo.</p></li>
+    <li class="item" data-cat="comidas"><span class="secao">Lanches (a partir das 18h)</span><h3>Wrap de Frango</h3><span class="preco">R$ 28,00</span><p>Frango (100 gramas), guacamole, bacon crocante.</p></li>
+    <li class="item" data-cat="comidas"><span class="secao">Lanches (a partir das 18h)</span><h3>GISA Burguer</h3><span class="preco">R$ 38,00</span><p>160g de carne, pão australiano, queijo, alface, bacon crocante, cebola caramelizada…</p></li>
+    <li class="item" data-cat="comidas"><span class="secao">Lanches (a partir das 18h)</span><h3>Wrap de Kebab</h3><span class="preco">R$ 28,00</span><p>Pão árabe, carne (150 gramas), molho de iogurte, batata frita (25 gramas) e mix de f…</p></li>
+    <li class="item" data-cat="comidas"><span class="secao">Lanches (a partir das 18h)</span><h3>French Burguer</h3><span class="preco">R$ 38,00</span><p>160g de carne, pão australiano, queijo gorgonzola, tomate seco, rúcula e molho pesto…</p></li>
+    <li class="item" data-cat="comidas"><span class="secao">Toasts</span><h3>Toast com queijo do Marajó, bacon caramelizado e ovo pochê</h3><span class="preco">R$ 28,00</span><p>Pão rústico australiano</p></li>
+    <li class="item" data-cat="comidas"><span class="secao">Toasts</span><h3>Toast com shitake e ervas</h3><span class="preco">R$ 26,00</span><p>Pão australiano rústico</p></li>
+    <li class="item" data-cat="comidas"><span class="secao">Toasts</span><h3>Toast com queijo coalho, presunto de parma e manteiga de cupuaçu</h3><span class="preco">R$ 26,00</span><p>Pão australiano rústico.</p></li>
+    <li class="item" data-cat="comidas"><span class="secao">Toasts</span><h3>Toast com queijo mussarela, presunto, tomate cereja e manjericão</h3><span class="preco">R$ 25,00</span><p>Pão australiano rústico.</p></li>
+    <li class="item" data-cat="comidas"><span class="secao">Toasts</span><h3>Toast com queijo do Marajó e creme de ovo</h3><span class="preco">R$ 25,00</span><p>Pão australiano rústico.</p></li>
+    <li class="item" data-cat="comidas"><span class="secao">Vitrine</span><h3>Pudim de leite</h3><span class="preco">R$ 12,00</span></li>
+    <li class="item" data-cat="comidas"><span class="secao">Vitrine</span><h3>Tartelete</h3><span class="preco">R$ 15,00</span><p>Chocolate meio amargo ou Paraense (massa neutra, brigadeiro branco, geleia de cupuaçu…</p></li>
+    <li class="item" data-cat="comidas"><span class="secao">Vitrine</span><h3>Quiches</h3><span class="preco">R$ 15,00</span><p>Carne assada: massa artesanal recheada com carne assada e queijo do Marajó. ou P…</p></li>
+    <li class="item" data-cat="drinks"><span class="secao">Classic drinks</span><h3>Tropical gin</h3><span class="preco">R$ 30,00</span><p>Gin Atlantis, Redbull frutas tropicais e rodela de laranja</p></li>
+    <li class="item" data-cat="drinks"><span class="secao">Classic drinks</span><h3>67 Calorias</h3><span class="preco">R$ 30,00</span><p>Gin Atlantis e Redbull 67 calorias</p></li>
+    <li class="item" data-cat="drinks"><span class="secao">Classic drinks</span><h3>Melancita</h3><span class="preco">R$ 30,00</span><p>Gin Atlantis, Martini Rosato, hortelã e Redbull melancia</p></li>
+    <li class="item" data-cat="drinks"><span class="secao">Classic drinks</span><h3>Mojito - Com Rum Bacardi</h3><span class="preco">R$ 25,00</span><p>Rum Bacardi, sumo de limão, xarope de açúcar, hortelã e água com gás</p></li>
+    <li class="item" data-cat="drinks"><span class="secao">Classic drinks</span><h3>Gin Tônica</h3><span class="preco">R$ 32,00</span><p>Gin Tanqueray, água tônica e sumo de limão</p></li>
+    <li class="item" data-cat="drinks"><span class="secao">Classic drinks</span><h3>Moscow Mule</h3><span class="preco">R$ 30,00</span><p>Vodka Smirnoff, xarope de gengibre, sumo de limão e espuma de gengibre</p></li>
+    <li class="item" data-cat="drinks"><span class="secao">Classic drinks</span><h3>Caipirinha</h3><span class="preco">R$ 22,00</span><p>Cachaça, limão e xarope de açúcar</p></li>
+    <li class="item" data-cat="drinks"><span class="secao">Classic drinks</span><h3>Caipirosca nacional</h3><span class="preco">R$ 28,00</span><p>Vodka Smirnoff, limão e xarope de açúcar</p></li>
+    <li class="item" data-cat="drinks"><span class="secao">Classic drinks</span><h3>Caipirosca importada</h3><span class="preco">R$ 32,00</span><p>Vodka Ketel One, limão e xarope de açúcar</p></li>
+    <li class="item" data-cat="drinks"><span class="secao">Classic drinks</span><h3>Negroni</h3><span class="preco">R$ 32,00</span><p>Gin Tanqueray, Vermouth rosso, Campari e zeste de laranja.</p></li>
+    <li class="item" data-cat="drinks"><span class="secao">Classic drinks</span><h3>New York Sour</h3><span class="preco">R$ 30,00</span><p>Bourbon, vinho tinto, sumo de limão siciliano e xarope de açúcar</p></li>
+    <li class="item" data-cat="drinks"><span class="secao">Classic drinks</span><h3>Pitaya Gin</h3><span class="preco">R$ 30,00</span><p>Gin Atlantis e Redbull Pitaya</p></li>
+    <li class="item" data-cat="drinks"><span class="secao">Classic drinks</span><h3>Aperol Spritz</h3><span class="preco">R$ 35,00</span><p>Aperol, espumante Salton, Vermouth Rosato, rodela de laranja e alecrim</p></li>
+    <li class="item" data-cat="drinks"><span class="secao">Local drinks</span><h3>GISA</h3><span class="preco">R$ 38,00</span><p>Vodka Absolut de açaí, geleia de jabuticaba, sumo de pitaya, sumo de limão, hortelã…</p></li>
+    <li class="item" data-cat="drinks"><span class="secao">Local drinks</span><h3>Jungle</h3><span class="preco">R$ 28,00</span><p>Cachaça de jambu, sumo de maracujá, xarope de açúcar e hortelã</p></li>
+    <li class="item" data-cat="drinks"><span class="secao">Local drinks</span><h3>Mangueirosa</h3><span class="preco">R$ 28,00</span><p>Rum Bacardi, manga, xarope de açúcar, manjericão e água com gás</p></li>
+    <li class="item" data-cat="drinks"><span class="secao">Local drinks</span><h3>Mosqueiro Mule</h3><span class="preco">R$ 32,00</span><p>Vodka Ketel One, infusão de coco com tapioca, sumo de limão, água com gás, raspas de…</p></li>
+    <li class="item" data-cat="drinks"><span class="secao">Local drinks</span><h3>Feeling good</h3><span class="preco">R$ 36,00</span><p>Vodka Smirnoff, aperol, infusão de morango com hibisco e xarope de açúcar</p></li>
+    <li class="item" data-cat="drinks"><span class="secao">Local drinks</span><h3>High Gin</h3><span class="preco">R$ 36,00</span><p>Gin Tanqueray, shrub de morango com baunilha, sumo de limão siciliano, chá de frutas…</p></li>
+    <li class="item" data-cat="drinks"><span class="secao">Local drinks</span><h3>Daiquiri de Bacuri</h3><span class="preco">R$ 30,00</span><p>Rum Bacardi, suco de bacuri, sumo de limão, xarope de açúcar</p></li>
+    <li class="item" data-cat="drinks"><span class="secao">Local drinks</span><h3>Tropicalize</h3><span class="preco">R$ 38,00</span><p>Gin Tanqueray, tequila José Cuervo ouro, licor de laranja Stock, limão siciliano, sh…</p></li>
+    <li class="item" data-cat="drinks"><span class="secao">Local drinks</span><h3>Red Wave</h3><span class="preco">R$ 30,00</span><p>Infusão de gin com hibisco, clara de ovo, limão siciliano, redução de frutas vermelh…</p></li>
+    <li class="item" data-cat="doses"><span class="secao">Doses</span><h3>Absolut de Açai</h3><span class="preco">R$ 35,00</span></li>
+    <li class="item" data-cat="doses"><span class="secao">Doses</span><h3>Cachaça de jambu</h3><span class="preco">R$ 14,00</span></li>
+    <li class="item" data-cat="doses"><span class="secao">Doses</span><h3>Cachaça de jambu c/ guaraná</h3><span class="preco">R$ 14,00</span></li>
+    <li class="item" data-cat="doses"><span class="secao">Doses</span><h3>Gin Tanqueray</h3><span class="preco">R$ 25,00</span></li>
+    <li class="item" data-cat="doses"><span class="secao">Doses</span><h3>Head shot</h3><span class="preco">R$ 15,00</span></li>
+    <li class="item" data-cat="doses"><span class="secao">Doses</span><h3>Jack Daniel’s</h3><span class="preco">R$ 32,00</span></li>
+    <li class="item" data-cat="doses"><span class="secao">Doses</span><h3>Jagermeister</h3><span class="preco">R$ 24,00</span></li>
+    <li class="item" data-cat="doses"><span class="secao">Doses</span><h3>Johnnie Walker Black</h3><span class="preco">R$ 32,00</span></li>
+    <li class="item" data-cat="doses"><span class="secao">Doses</span><h3>Licor 43</h3><span class="preco">R$ 22,00</span></li>
+    <li class="item" data-cat="doses"><span class="secao">Doses</span><h3>Old Parr</h3><span class="preco">R$ 35,00</span></li>
+    <li class="item" data-cat="doses"><span class="secao">Doses</span><h3>Tequila José Cuervo</h3><span class="preco">R$ 28,00</span></li>
+    <li class="item" data-cat="doses"><span class="secao">Doses</span><h3>Vodka Smirnoff</h3><span class="preco">R$ 18,00</span></li>
+    <li class="item" data-cat="doses"><span class="secao">Doses</span><h3>Vodka Ketel One</h3><span class="preco">R$ 24,00</span></li>
+    <li class="item" data-cat="cervejas"><span class="secao">Craft beers</span><h3>Heineken</h3><span class="preco">R$ 14,00</span></li>
+    <li class="item" data-cat="cervejas"><span class="secao">Craft beers</span><h3>Cerpa Export</h3><span class="preco">R$ 12,00</span></li>
+    <li class="item" data-cat="cervejas"><span class="secao">Craft beers</span><h3>Cerpa Prime</h3><span class="preco">R$ 12,00</span></li>
+    <li class="item" data-cat="cervejas"><span class="secao">Craft beers</span><h3>Tijuca</h3><span class="preco">R$ 12,00</span></li>
+    <li class="item" data-cat="sem-alcool"><span class="secao"></span><h3>Água mineral</h3><span class="preco">R$ 5,00</span></li>
+    <li class="item" data-cat="sem-alcool"><span class="secao"></span><h3>Água com gás</h3><span class="preco">R$ 6,00</span></li>
+    <li class="item" data-cat="sem-alcool"><span class="secao"></span><h3>Água tônica</h3><span class="preco">R$ 8,00</span></li>
+    <li class="item" data-cat="sem-alcool"><span class="secao"></span><h3>Redbull</h3><span class="preco">R$ 15,00</span></li>
+    <li class="item" data-cat="sem-alcool"><span class="secao"></span><h3>Refrigerante</h3><span class="preco">R$ 8,00</span></li>
+    <li class="item" data-cat="cervejas"><span class="secao"></span><h3>Heineken</h3><span class="preco">R$ 14,00</span></li>
+    <li class="item" data-cat="sem-alcool"><span class="secao">Chá gelado</span><h3>Chá gelado</h3><span class="preco">R$ 25,00</span><p>Hibisco, morango e açúcar orgânico</p></li>
+    <li class="item" data-cat="sem-alcool"><span class="secao"></span><h3>Tradicional</h3><span class="preco">R$ 22,00</span><p>Amendoim, pó de guaraná, leite em pó, farinha de castanha, xarope de guaraná e leite…</p></li>
+    <li class="item" data-cat="sem-alcool"><span class="secao"></span><h3>Guaraná de Café</h3><span class="preco">R$ 22,00</span></li>
+    <li class="item" data-cat="sem-alcool"><span class="secao"></span><h3>Maracujá</h3><span class="preco">R$ 24,00</span><p>Maracujá, leite em pó, farinha de castanha, xarope de guaraná e leite condensado</p></li>
+    <li class="item" data-cat="sem-alcool"><span class="secao"></span><h3>Morango</h3><span class="preco">R$ 26,00</span><p>Morango, essência de morango, leite em pó, farinha de castanha, xarope de guaraná e …</p></li>
+    <li class="item" data-cat="sem-alcool"><span class="secao"></span><h3>Guaraná de Coco</h3><span class="preco">R$ 26,00</span></li>
+    <li class="item" data-cat="sem-alcool"><span class="secao">Sucos</span><h3>Abacaxi</h3><span class="preco">R$ 10,00</span></li>
+    <li class="item" data-cat="sem-alcool"><span class="secao">Sucos</span><h3>Acerola</h3><span class="preco">R$ 10,00</span></li>
+    <li class="item" data-cat="sem-alcool"><span class="secao">Sucos</span><h3>Laranja</h3><span class="preco">R$ 10,00</span></li>
+    <li class="item" data-cat="sem-alcool"><span class="secao">Sucos</span><h3>Limão</h3><span class="preco">R$ 10,00</span></li>
+    <li class="item" data-cat="sem-alcool"><span class="secao">Sucos</span><h3>Manga</h3><span class="preco">R$ 10,00</span></li>
+    <li class="item" data-cat="sem-alcool"><span class="secao">Sucos</span><h3>Maracujá</h3><span class="preco">R$ 10,00</span></li>
+    <li class="item" data-cat="sem-alcool"><span class="secao">Sucos</span><h3>Morango</h3><span class="preco">R$ 15,00</span></li>
+    <li class="item" data-cat="sem-alcool"><span class="secao">Sucos vida</span><h3>Suco verde</h3><span class="preco">R$ 18,00</span><p>Abacaxi, manjericão, hortelã, couve e capim santo</p></li>
+    <li class="item" data-cat="sem-alcool"><span class="secao">Sucos vida</span><h3>Suco laranja</h3><span class="preco">R$ 18,00</span><p>Acerola, taperebá, tangerina e cenoura</p></li>
+    <li class="item" data-cat="sem-alcool"><span class="secao">Sucos vida</span><h3>Suco vermelho</h3><span class="preco">R$ 18,00</span><p>Beterraba, maçã, tangerina e hortelã</p></li>
+    <li class="item" data-cat="sem-alcool"><span class="secao">Sucos vida</span><h3>Suco amarelo</h3><span class="preco">R$ 18,00</span><p>Manga, maracujá, cenoura, cúrcuma e manjericão</p></li>
+    <li class="item" data-cat="sem-alcool"><span class="secao">Sucos vida</span><h3>Suco branco</h3><span class="preco">R$ 18,00</span><p>Bacuri, abacaxi e maçã</p></li>
+    <li class="item" data-cat="adicionais"><span class="secao">Adicionais (smoothies e guaraná)</span><h3>Granola</h3><span class="preco">R$ 4,00</span></li>
+    <li class="item" data-cat="adicionais"><span class="secao">Adicionais (smoothies e guaraná)</span><h3>Coco tostado</h3><span class="preco">R$ 4,00</span></li>
+    <li class="item" data-cat="adicionais"><span class="secao">Adicionais (smoothies e guaraná)</span><h3>Coco ralado</h3><span class="preco">R$ 3,00</span></li>
+    <li class="item" data-cat="adicionais"><span class="secao">Adicionais (smoothies e guaraná)</span><h3>Mel</h3><span class="preco">R$ 4,00</span></li>
+    <li class="item" data-cat="adicionais"><span class="secao">Adicionais (smoothies e guaraná)</span><h3>Chia</h3><span class="preco">R$ 3,00</span></li>
+    <li class="item" data-cat="adicionais"><span class="secao">Adicionais (smoothies e guaraná)</span><h3>Castanha do Pará</h3><span class="preco">R$ 5,00</span></li>
+    <li class="item" data-cat="adicionais"><span class="secao">Adicionais (smoothies e guaraná)</span><h3>Guaraná em pó</h3><span class="preco">R$ 4,00</span></li>
+    <li class="item" data-cat="adicionais"><span class="secao">Adicionais (smoothies e guaraná)</span><h3>Amendoim</h3><span class="preco">R$ 4,00</span></li>
+    <li class="item" data-cat="adicionais"><span class="secao">Adicionais (smoothies e guaraná)</span><h3>Leite</h3><span class="preco">R$ 3,00</span></li>
+    <li class="item" data-cat="adicionais"><span class="secao">Adicionais (smoothies e guaraná)</span><h3>Leite condensado</h3><span class="preco">R$ 3,00</span></li>
   </ul>
 </section>
 </main>
@@ -54,10 +132,10 @@
 <footer class="rodape">
   <div>
     <strong>GISA BAR</strong>
-    <p>Endereço: [A CONFIRMAR]<br>Telefone: [A CONFIRMAR]</p>
+    <p>Endereço: Rua do Exemplo, 123 — Bairro Fictício, Rio de Janeiro/RJ (fictício)<br>Telefone: (00) 00000-0000 (fictício)</p>
   </div>
   <div>
-    <p>Horário: [A CONFIRMAR]<br>Instagram: [A CONFIRMAR]</p>
+    <p>Horário: Terça a domingo, 18h às 00h (fictício)<br>Instagram: @perfil_ficticio_gisa (placeholder)</p>
   </div>
   <p class="direitos">© <span id="ano">2026</span> GISA BAR. Projeto acadêmico.</p>
 </footer>
