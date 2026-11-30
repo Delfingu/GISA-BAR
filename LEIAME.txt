@@ -1,0 +1,11 @@
+GISA BAR - como usar
+
+TESTAR: descompacte e abra index.html no navegador (duplo clique).
+
+PREENCHER: procure por "[A CONFIRMAR]" nas páginas e troque pelos dados reais do bar.
+FOTOS: coloque suas fotos reais em imagens/banners (banner1-3.jpg) e imagens/fotografias
+(ambiente1-3.jpg, sobre1-2.jpg). Sem as fotos, o site mostra espaços reservados.
+
+PUBLICAR (grátis), uma opção:
+ - Netlify Drop: acesse app.netlify.com/drop e arraste a pasta GISA-BAR.
+ - GitHub Pages: suba os arquivos num repositório e ative Settings > Pages.

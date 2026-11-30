@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Cardápio do GISA BAR: cervejas, drinks, bebidas sem álcool, petiscos e porções.">
+<meta name="keywords" content="GISA BAR, bar, boteco, petiscos, cerveja gelada, cardápio">
+<meta name="author" content="Projeto acadêmico - Desenvolvimento de Aplicações I">
+<meta name="theme-color" content="#3a0a14">
+<meta property="og:title" content="Cardápio | GISA BAR">
+<meta property="og:description" content="Cardápio do GISA BAR: cervejas, drinks, bebidas sem álcool, petiscos e porções.">
+<meta property="og:type" content="website">
+<title>Cardápio | GISA BAR</title>
+<link rel="icon" type="image/svg+xml" href="imagens/favicon.svg">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="pular" href="#conteudo">Ir para o conteúdo</a>
+<header class="topo">
+  <a class="logo" href="index.html"><img src="imagens/logo.svg" alt="GISA BAR - página inicial" width="160" height="44"></a>
+  <button class="menu-btn" aria-expanded="false" aria-controls="menu">Menu</button>
+  <nav id="menu" class="menu" aria-label="Navegação principal">
+    <a href="index.html">Início</a><a href="cardapio.html">Cardápio</a><a href="sobre.html">Sobre</a><a class="dir" href="fotos.html">Fotos</a><a class="dir" href="agenda.html">Agenda</a><a class="dir" href="contato.html">Contato</a>
+  </nav>
+</header>
+<div class="azulejo" aria-hidden="true"></div>
+<main id="conteudo">
+<section class="bloco">
+  <h1>Cardápio</h1>
+  <p class="aviso"><strong>Conteúdo demonstrativo.</strong> Os itens e valores abaixo são exemplos. O cardápio e os preços oficiais serão inseridos após confirmação do GISA BAR.</p>
+  <div class="filtros" role="group" aria-label="Filtrar por categoria">
+    <button class="filtro ativo" data-filtro="todos">Todos</button>
+    <button class="filtro" data-filtro="cervejas">Cervejas</button>
+    <button class="filtro" data-filtro="drinks">Drinks</button>
+    <button class="filtro" data-filtro="sem-alcool">Sem álcool</button>
+    <button class="filtro" data-filtro="petiscos">Petiscos</button>
+    <button class="filtro" data-filtro="porcoes">Porções</button>
+  </div>
+  <ul class="itens">
+    <li class="item" data-cat="cervejas"><h3>Cerveja long neck</h3><p>Gelada. Marcas a confirmar.</p><span class="preco">Preço a confirmar</span></li>
+    <li class="item" data-cat="cervejas"><h3>Chope</h3><p>Tirado na hora. Disponibilidade a confirmar.</p><span class="preco">Preço a confirmar</span></li>
+    <li class="item" data-cat="drinks"><h3>Caipirinha</h3><p>Drink clássico de boteco. Sabores a confirmar.</p><span class="preco">Preço a confirmar</span></li>
+    <li class="item" data-cat="drinks"><h3>Drink da casa</h3><p>Receita a ser informada pelo bar.</p><span class="preco">Preço a confirmar</span></li>
+    <li class="item" data-cat="sem-alcool"><h3>Refrigerante</h3><p>Opções a confirmar.</p><span class="preco">Preço a confirmar</span></li>
+    <li class="item" data-cat="sem-alcool"><h3>Suco natural</h3><p>Sabores a confirmar.</p><span class="preco">Preço a confirmar</span></li>
+    <li class="item" data-cat="petiscos"><h3>Petisco da casa</h3><p>Descrição a ser informada pelo bar.</p><span class="preco">Preço a confirmar</span></li>
+    <li class="item" data-cat="petiscos"><h3>Pastel</h3><p>Recheios a confirmar.</p><span class="preco">Preço a confirmar</span></li>
+    <li class="item" data-cat="porcoes"><h3>Porção para dividir</h3><p>Itens e tamanhos a confirmar.</p><span class="preco">Preço a confirmar</span></li>
+    <li class="item" data-cat="porcoes"><h3>Batata frita</h3><p>Porção. Acompanhamentos a confirmar.</p><span class="preco">Preço a confirmar</span></li>
+  </ul>
+</section>
+</main>
+<div class="azulejo" aria-hidden="true"></div>
+<footer class="rodape">
+  <div>
+    <strong>GISA BAR</strong>
+    <p>Endereço: [A CONFIRMAR]<br>Telefone: [A CONFIRMAR]</p>
+  </div>
+  <div>
+    <p>Horário: [A CONFIRMAR]<br>Instagram: [A CONFIRMAR]</p>
+  </div>
+  <p class="direitos">© <span id="ano">2026</span> GISA BAR. Projeto acadêmico.</p>
+</footer>
+<script src="js/script.js"></script>
+</body>
+</html>
