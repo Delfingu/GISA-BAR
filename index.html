@@ -3,14 +3,14 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Fale com o GISA BAR: endereço, telefone, WhatsApp, Instagram, horários e formulário.">
+<meta name="description" content="GISA BAR: cerveja gelada, petisco na mesa e a conversa de sempre.">
 <meta name="keywords" content="GISA BAR, bar, boteco, petiscos, cerveja gelada, cardápio">
 <meta name="author" content="Projeto acadêmico - Desenvolvimento de Aplicações I">
 <meta name="theme-color" content="#3a0a14">
-<meta property="og:title" content="Contato | GISA BAR">
-<meta property="og:description" content="Fale com o GISA BAR: endereço, telefone, WhatsApp, Instagram, horários e formulário.">
+<meta property="og:title" content="Início | GISA BAR">
+<meta property="og:description" content="GISA BAR: cerveja gelada, petisco na mesa e a conversa de sempre.">
 <meta property="og:type" content="website">
-<title>Contato | GISA BAR</title>
+<title>Início | GISA BAR</title>
 <link rel="icon" type="image/svg+xml" href="imagens/favicon.svg">
 <link rel="stylesheet" href="css/style.css">
 </head>
@@ -33,6 +33,7 @@
   </div>
   <button class="seta ant" aria-label="Slide anterior">‹</button>
   <button class="seta prox" aria-label="Próximo slide">›</button>
+  <button class="seta pausa" type="button" aria-label="Pausar carrossel" aria-pressed="false">Pausar</button>
   <div class="pontos" role="tablist" aria-label="Escolher slide"></div>
 </section>
 <section class="bloco cardapio-home">
@@ -62,8 +63,9 @@
 </section>
 <section class="bloco contato" id="contato">
   <h2>Contato</h2>
-  <div class="contato-grade"><form id="form-contato" novalidate>
-      <h2>Mande uma mensagem</h2>
+  <div class="contato-grade"><details class="form-expandivel">
+      <summary>Mande uma mensagem</summary>
+      <form id="form-contato" novalidate>
       <label for="nome">Nome</label>
       <input id="nome" name="nome" type="text" autocomplete="name">
       <small class="erro" data-erro="nome"></small>
@@ -75,7 +77,8 @@
       <small class="erro" data-erro="mensagem"></small>
       <button class="botao" type="submit">Enviar mensagem</button>
       <p id="retorno" role="status" aria-live="polite"></p>
-    </form>
+      </form>
+    </details>
     <div class="mapa pendente">[Mapa: incluir após confirmar o endereço]<br>Endereço e telefone: a confirmar</div>
   </div>
 </section>

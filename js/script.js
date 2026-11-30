@@ -48,8 +48,11 @@ document.addEventListener('DOMContentLoaded', function () {
   if (carrossel) {
     const slides = carrossel.querySelectorAll('.slide');
     const areaPontos = carrossel.querySelector('.pontos');
+    const botaoPausa = carrossel.querySelector('.pausa');
+    const movimentoReduzido = window.matchMedia('(prefers-reduced-motion: reduce)');
     let atual = 0;
     let timer;
+    let pausado = movimentoReduzido.matches;
 
     // cria um indicador (bolinha) para cada slide
     slides.forEach(function (_, i) {
@@ -68,11 +71,25 @@ document.addEventListener('DOMContentLoaded', function () {
       slides[atual].classList.add('ativo');
       pontos[atual].classList.add('ativo');
     }
-    function reiniciar() { clearInterval(timer); timer = setInterval(function () { mostrar(atual + 1); }, 5000); }
+    function atualizarPausa() {
+      botaoPausa.setAttribute('aria-pressed', pausado);
+      botaoPausa.setAttribute('aria-label', pausado ? 'Reproduzir carrossel' : 'Pausar carrossel');
+      botaoPausa.textContent = pausado ? 'Reproduzir' : 'Pausar';
+    }
+    function reiniciar() {
+      clearInterval(timer);
+      if (!pausado) timer = setInterval(function () { mostrar(atual + 1); }, 5000);
+    }
 
     carrossel.querySelector('.prox').addEventListener('click', function () { mostrar(atual + 1); reiniciar(); });
     carrossel.querySelector('.ant').addEventListener('click', function () { mostrar(atual - 1); reiniciar(); });
+    botaoPausa.addEventListener('click', function () {
+      pausado = !pausado;
+      atualizarPausa();
+      reiniciar();
+    });
     mostrar(0);
+    atualizarPausa();
     reiniciar();
   }
 
